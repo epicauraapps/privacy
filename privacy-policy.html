@@ -46,13 +46,13 @@
 <main class="wrap">
 
   <section>
-    <p class="muted">Last updated: 14 November 2026</p>
+    <p class="muted">Last updated: 4 December 2026</p>
     <p>This Privacy Policy explains how the Android app <b>Tools Pocket – Daily Utilities</b>
     (package <code>com.epicauraapps.toolpocket</code>), made by <b>EpicAura Apps</b> ("we", "us"),
     handles information. By using the app, you agree to this policy.</p>
     <p><b>In short:</b> all tools work on your phone. We do not ask you to create an account, and we
-    do not collect your name, email, photos, scanned codes, passwords or text. We use Google Firebase
-    to understand app usage, fix crashes and change app settings remotely.</p>
+    do not collect your name, email, photos, documents, scanned codes, passwords or text. We use Google Firebase
+    to understand app usage, fix crashes and change app settings remotely, and Google Play to offer app updates.</p>
   </section>
 
   <section>
@@ -61,13 +61,25 @@
     <ul>
       <li><b>Camera</b> (Barcode Scanner, QR Scanner, Magnifier, Flashlight): the camera image is used live
         to scan codes, zoom or turn on the light. No photo or video is saved or uploaded.</li>
-      <li><b>Images you pick</b> in the Magnifier: opened only to view them on your phone.</li>
+      <li><b>Images you pick</b> in the Magnifier and the Image Compressor: chosen with Android's photo picker
+        (the app does not get access to your whole gallery) and processed only on your phone. Compressed copies
+        are kept in the app's temporary folder until you save or share them, and Android may clear them later.</li>
+      <li><b>Documents you scan</b> with the Document Scanner: the scanner is provided by Google Play services
+        and works on your phone. Your PDFs are saved inside the app until you delete them; they leave the app
+        only if you tap Save or Share.</li>
+      <li><b>QR codes you create</b> with the QR Generator (including Wi-Fi names and passwords, phone numbers,
+        emails and contact details): made on your phone. The image is saved or shared only if you tap Save or Share.</li>
       <li><b>Scan results, text, numbers and calculations</b> (calculators, converters, Text Case Converter):
         stay on your phone. They are shared only if you tap Copy or Share yourself.</li>
       <li><b>Passwords</b> made by the Password Generator: created on your phone and never stored or sent.
         When copied, they are marked as sensitive so Android hides them in the clipboard preview.</li>
-      <li><b>Settings</b> such as your chosen theme (System, Light or Dark) are saved on your phone.</li>
+      <li><b>Settings</b> such as your chosen theme (System, Light or Dark), app language, units, and the order
+        and pins of your tools are saved on your phone.</li>
     </ul>
+    <p><b>Web pages you choose to open:</b> in the QR and Barcode Scanner, if you tap <i>Open link</i> or
+      <i>Search this code</i>, the page opens inside the app using your phone's browser (Chrome Custom Tabs).
+      The link, or the scanned text for a Google search, is then sent to that website or to Google, and their
+      privacy policies apply. Nothing is opened unless you tap the button.</p>
   </section>
 
   <section>
@@ -77,7 +89,8 @@
       <tr><th>Service</th><th>What it collects</th><th>Why</th></tr>
       <tr>
         <td>Firebase Analytics</td>
-        <td>App usage events (for example app opens and screens viewed), app instance ID, Android advertising ID,
+        <td>App usage events (for example app opens, screens viewed, which tool was opened and when tools are
+          pinned or re-ordered), app instance ID, Android advertising ID,
           device model, Android version, app version, language, and approximate country (from IP address).</td>
         <td>To understand which tools people use and improve the app.</td>
       </tr>
@@ -91,6 +104,18 @@
         <td>Firebase Remote Config</td>
         <td>A random installation ID, app version and country.</td>
         <td>To change app settings without a new update.</td>
+      </tr>
+      <tr>
+        <td>Google Play In-App Updates</td>
+        <td>The app asks Google Play whether a newer version exists. Google Play handles the download and
+          install.</td>
+        <td>To offer you the newest version of the app.</td>
+      </tr>
+      <tr>
+        <td>Google Play services – ML Kit Document Scanner</td>
+        <td>The scanning itself happens on your phone and your documents are not sent to Google. Google Play
+          services may download the scanner on first use and may collect basic usage and performance data about it.</td>
+        <td>To scan documents.</td>
       </tr>
     </table>
     <p>This information does not identify you by name. Please read
@@ -111,10 +136,12 @@
   <section>
     <h2>4. Permissions</h2>
     <ul>
-      <li><b>Camera:</b> for scanning, the magnifier and the flashlight. Asked only when you open these tools.
-        You can deny it and still use all other tools.</li>
-      <li><b>Internet and network state:</b> used only by Firebase to send usage and crash data.
-        All tools work without internet.</li>
+      <li><b>Camera:</b> for the QR and Barcode Scanner, the magnifier and the flashlight. Asked only when you
+        open these tools. You can deny it and still use all other tools. (The Document Scanner uses Google's
+        scanner and does not need this permission.)</li>
+      <li><b>Internet and network state:</b> used by Firebase to send usage and crash data, by Google Play to
+        check for updates, to open web pages you choose, and to download the document scanner the first time.
+        Most tools work without internet.</li>
       <li><b>Advertising ID:</b> used by Firebase Analytics for usage statistics.</li>
     </ul>
   </section>
