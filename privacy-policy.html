@@ -46,13 +46,14 @@
 <main class="wrap">
 
   <section>
-    <p class="muted">Last updated: 4 December 2026</p>
+    <p class="muted">Last updated: 26 December 2026</p>
     <p>This Privacy Policy explains how the Android app <b>Tools Pocket – Daily Utilities</b>
     (package <code>com.epicauraapps.toolpocket</code>), made by <b>EpicAura Apps</b> ("we", "us"),
     handles information. By using the app, you agree to this policy.</p>
     <p><b>In short:</b> all tools work on your phone. We do not ask you to create an account, and we
     do not collect your name, email, photos, documents, scanned codes, passwords or text. We use Google Firebase
-    to understand app usage, fix crashes and change app settings remotely, and Google Play to offer app updates.</p>
+    to understand app usage, fix crashes, change app settings remotely and send app news, Google AdMob to show ads
+    that keep the app free, and Google Play to offer app updates.</p>
   </section>
 
   <section>
@@ -106,6 +107,18 @@
         <td>To change app settings without a new update.</td>
       </tr>
       <tr>
+        <td>Firebase Cloud Messaging</td>
+        <td>A random messaging token for your installation and basic delivery data.</td>
+        <td>To send you app news, if you allowed notifications.</td>
+      </tr>
+      <tr>
+        <td>Google AdMob (ads) and Google User Messaging Platform (consent)</td>
+        <td>Android advertising ID, IP address (used for approximate location), device and app information, ads
+          shown and tapped, and diagnostic data. In regions where the law requires it, also your consent choices.</td>
+        <td>To show ads, limit how often you see them, measure them and prevent fraud. Ads may be personalized
+          if you allow it.</td>
+      </tr>
+      <tr>
         <td>Google Play In-App Updates</td>
         <td>The app asks Google Play whether a newer version exists. Google Play handles the download and
           install.</td>
@@ -118,6 +131,8 @@
         <td>To scan documents.</td>
       </tr>
     </table>
+    <p>How Google uses data from apps with its ads:
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
     <p>This information does not identify you by name. Please read
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and
       <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</p>
@@ -129,8 +144,10 @@
       <li>To keep the app working and fix crashes.</li>
       <li>To understand which tools are popular and plan new features.</li>
       <li>To change app settings remotely.</li>
+      <li>To show ads, which keep the app free.</li>
+      <li>To send app news and greetings, if you allowed notifications.</li>
     </ul>
-    <p>We do <b>not</b> sell your information, and we do not use it to identify you personally.</p>
+    <p>We do <b>not</b> sell your name, contacts or files (we do not have them), and we do not use it to identify you personally.</p>
   </section>
 
   <section>
@@ -139,10 +156,14 @@
       <li><b>Camera:</b> for the QR and Barcode Scanner, the magnifier and the flashlight. Asked only when you
         open these tools. You can deny it and still use all other tools. (The Document Scanner uses Google's
         scanner and does not need this permission.)</li>
-      <li><b>Internet and network state:</b> used by Firebase to send usage and crash data, by Google Play to
+      <li><b>Internet and network state:</b> used by Firebase to send usage and crash data, by AdMob to load ads, by Google Play to
         check for updates, to open web pages you choose, and to download the document scanner the first time.
         Most tools work without internet.</li>
-      <li><b>Advertising ID:</b> used by Firebase Analytics for usage statistics.</li>
+      <li><b>Advertising ID:</b> used by Firebase Analytics for usage statistics and by AdMob for ads.</li>
+      <li><b>Notifications:</b> to tell you when your timer is done, and for app news. Asked once; you can say no
+        and still use all tools.</li>
+      <li><b>Exact alarms and start after restart:</b> so your timer and greeting notifications come at the right
+        time, also after the phone was restarted.</li>
     </ul>
   </section>
 
@@ -157,6 +178,9 @@
     <ul>
       <li>You can reset or delete your advertising ID in your phone's settings
         (Settings → Privacy → Ads, or Settings → Google → Ads).</li>
+      <li>Where the law requires it (for example in the EU and the UK), the app asks for your consent before showing
+        ads. You can change it later in the app: Settings → Ad privacy choices.</li>
+      <li>You can turn off notifications in Settings → Apps → Tools Pocket → Notifications.</li>
       <li>You can turn off the camera permission in Settings → Apps → Tools Pocket → Permissions.</li>
       <li>Uninstalling the app removes all data stored on your phone.</li>
       <li>To ask for deletion of data linked to your installation, email us (see below).</li>
@@ -171,7 +195,7 @@
 
   <section>
     <h2>8. Security</h2>
-    <p>Data sent to Firebase is encrypted in transit (HTTPS). No method is 100% secure, but we use trusted
+    <p>Data sent to Google services is encrypted in transit (HTTPS). No method is 100% secure, but we use trusted
       services and collect as little as possible.</p>
   </section>
 
